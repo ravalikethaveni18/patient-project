@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- <ul class="menu">
+<li><i class="fa-solid fa-house"></i> Dashboard</li>
+<li class="active"><i class="fa-solid fa-users"></i> Patients</li>
+<li><i class="fa-solid fa-calendar"></i> Schedule</li>
+<li><i class="fa-solid fa-message"></i> Messages</li>
+<li><i class="fa-solid fa-credit-card"></i> Transactions</li>
+</ul> -->
+</head>
+
+<body>
+
+<div class="container">
+
+   <aside class="sidebar">
+
+<h2>Tech.Care</h2>
+
+<ul class="menu">
+    <li>Dashboard</li>
+    <li class="active">Patients</li>
+    <li>Schedule</li>
+    <li>Messages</li>
+    <li>Transactions</li>
+</ul>
+
+</aside>
+
+    <main class="content">
+
+    <div class="header">
+
+        <input type="text" placeholder="Search">
+
+        <div class="user">
+            <span>Dr. Jessica</span>
+        </div>
+
+    </div>
+
+    
+    <div class="dashboard">
+
+        <div class="left-panel">
+
+           <div id="diagnosisHistory" class="card">
+
+    <h2>Diagnosis History</h2>
+
+    <canvas id="bpChart"></canvas>
+
+</div>
+
+            <div id="diagnosticList" class="card">
+
+    <h2>Diagnostic List</h2>
+
+    <table id="diagnosisTable">
+
+        <thead>
+            <tr>
+                <th>Problem</th>
+                <th>Description</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+        </div>
+
+        <div class="right-panel">
+
+            <div id="patientProfile" class="card"></div>
+
+            <div id="labResults" class="card">
+
+    <h2>Lab Results</h2>
+
+    <ul id="labList"></ul>
+
+</div>
+</div>
+</div>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
